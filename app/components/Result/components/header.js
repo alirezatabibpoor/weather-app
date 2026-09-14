@@ -21,7 +21,7 @@ return(
   <>
  <div className= "m-4 dark:bg-gray-600 mt-3 rounded-2xl bg-white/10 p-3 text-center backdrop-blur hover:scale-105 transition duration-200">
   <p className="text-sm text-blue-100">
-    Local Time
+    <b>Local Time</b>
   </p>
 
   <h2 className="text-2xl font-bold">
